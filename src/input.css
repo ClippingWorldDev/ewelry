@@ -1633,21 +1633,21 @@
   }
 
   .footer-brand p {
-    @apply text-ink-light-muted text-[11px] leading-relaxed mt-3.5 max-w-[290px];
+    @apply text-ink-light-muted text-[13px] leading-relaxed mt-3.5 max-w-[300px];
   }
 
   .footer-col h4 {
-    @apply font-sans text-[11px] font-semibold tracking-[0.18em] uppercase text-gold-light mb-4;
+    @apply font-sans text-xs font-semibold tracking-[0.18em] uppercase text-gold-light mb-4;
   }
 
   .footer-col ul,
   .footer-links {
-    @apply grid gap-2 list-none text-[11px] text-ink-light-muted;
+    @apply grid gap-2.5 list-none text-[13px] text-ink-light-muted;
   }
 
   .footer-col a,
   .footer-links a {
-    @apply text-[11px] text-ink-light-muted transition-colors duration-200 hover:text-white;
+    @apply text-[13px] text-ink-light-muted transition-colors duration-200 hover:text-white;
   }
 
   .footer-col a:hover,
@@ -1656,7 +1656,7 @@
   }
 
   .footer-bottom {
-    @apply pt-7 border-t border-white/10 flex flex-wrap justify-between items-center gap-4 text-[11px] text-ink-light-muted;
+    @apply pt-7 border-t border-white/10 flex flex-wrap justify-between items-center gap-4 text-xs text-ink-light-muted;
   }
 
   /* 400% Macro Loupe Inspector */
